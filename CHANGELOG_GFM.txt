@@ -1,0 +1,3 @@
+### Version 2026.11.06.02.09 <sub>*(11/06/2026)*</sub>
+
+* Initial public release.

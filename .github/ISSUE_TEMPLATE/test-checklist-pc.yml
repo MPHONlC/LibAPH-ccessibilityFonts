@@ -1,0 +1,108 @@
+name: "\u2705 LibAPH-ccessibilityFonts Test Checklist (PC)"
+description: Run through LibAPH-ccessibilityFonts's PC test checklist and report results
+title: '[TEST][PC] '
+labels:
+- testing
+assignees:
+- MPHONlC
+body:
+- type: markdown
+  attributes:
+    value: Thanks for testing **LibAPH-ccessibilityFonts** on PC! Check off everything you actually tested and confirmed working. Anything broken or partly working, describe it in the notes field at the end instead of checking it off.
+- type: input
+  id: version
+  attributes:
+    label: Add-on version
+    placeholder: e.g. 2026.09.29.21.48
+  validations:
+    required: true
+- type: dropdown
+  id: platform
+  attributes:
+    label: Platform
+    options:
+    - PC (NA)
+    - PC (EU)
+    - PC (PTS)
+  validations:
+    required: true
+- type: checkboxes
+  id: pc_tests
+  attributes:
+    label: PC tests confirmed working
+    options:
+    - label: 'Load: Enable LibAPH-ccessibilityFonts and /reloadui.'
+    - label: 'Settings panel: Open Settings, Add-Ons, LibAPH-ccessibilityFonts.'
+    - label: 'Without LibAddonMenu: Disable LibAddonMenu-2.0 and /reloadui.'
+    - label: 'Game faces in the Preview: With the whole-UI tick off, pick Game: Antique, Game: Bold, Game: Gamepad Light, Game: Gamepad Medium, Game: Gamepad Bold, Game: Handwritten, then Game: Stone Tablet in Typeface.'
+    - label: 'Bundled faces in the Preview: Pick Arcade Pixel, Old Blackletter, Caveat, JetBrains Mono, then Cinzel in Typeface.'
+    - label: 'Languages in the Preview: Pick Oswald, then Noto Sans CJK, Noto Serif CJK, Pencil Script and Galmuri11 in Typeface, and read each line of the Preview.'
+    - label: 'Typeface tags: Open the Typeface list and read the names.'
+    - label: 'Special Characters line: Pick Noto Sans CJK, then Atkinson Hyperlegible Next, and read the Special Characters line of the Preview.'
+    - label: 'Game face for the whole UI: Pick Game: Gamepad Medium, tick the whole-UI box, then untick it.'
+    - label: 'Big fonts: Pick Noto Serif CJK, tick the whole-UI box and /reloadui. Do the same with Pencil Script, then Noto Sans CJK.'
+    - label: 'Korean in the big fonts: With Noto Serif CJK or Pencil Script picked, read Korean chat or item names.'
+    - label: 'Fonts in another add-on: With APH-ccessibility on, pick Arcade Pixel, then Caveat, in its Typeface dropdown.'
+    - label: 'Library missing: Disable LibAPH-ccessibilityFonts and /reloadui, then open APH-ccessibility''s settings.'
+    - label: 'Your own font: Turn a .ttf into a .slug with the README''s steps for your system and drop it into the LibAPH-ccessibilityFonts folder. Type file.slug = My Font in Add a font and press Enter. Look at the Typeface list, then /reloadui and look at APH-ccessibility''s Typeface dropdown.'
+    - label: 'Your own fonts: several and notes: Add a second font the same way. Then add missing.slug = Missing, the first file again, and a name ending in .ttf.'
+    - label: 'Your own fonts: remove: In Remove a font pick missing.slug, then one of your fonts, then the last one.'
+    - label: 'A font the game can''t load: Write file.otf = Not Slug in Your own fonts.'
+    - label: 'Wrong file name: Write nothere.slug = Missing in Your own fonts and /reloadui. Leave the whole-UI tick off.'
+    - label: 'Wrong file, whole UI: Pick Missing in Typeface and tick the whole-UI box. Then type /aphfontsoff in chat.'
+    - label: 'Whole UI on: Tick Use one typeface for the whole UI and pick Old Blackletter.'
+    - label: 'Switching live: With the whole-UI tick on, pick Arcade Pixel, then Special Elite.'
+    - label: 'In the world: With the whole-UI tick on, stand near someone with nameplates on, face something you can use, and hit a training dummy.'
+    - label: 'Recovery command: With the whole-UI tick, the size tick and Underline on, type /aphfontsoff in chat. Then type it again.'
+    - label: 'Full restart: With the whole-UI tick on, quit to desktop and start the game again.'
+    - label: 'Tight layouts: With the whole-UI tick on, open Inventory, the Map and the Add-Ons list.'
+    - label: 'Character switch: With the whole-UI tick on, log out to character select and log back in.'
+    - label: 'Whole UI off: Untick Use one typeface for the whole UI.'
+    - label: 'Thicker Text: With the whole-UI tick on, pick Caveat and tick Thicker Text. Look at the Preview and any menu, then untick it.'
+    - label: 'Bold: With the whole-UI tick on, pick Dyslexia Reader and tick Bold. Look at the Preview and any menu. Then pick Atkinson Hyperlegible Next, then Caveat.'
+    - label: 'Bold with Thicker Text: With Dyslexia Reader and Bold on, tick Thicker Text, then untick both.'
+    - label: 'Bold in the world: With Dyslexia Reader and Bold on, look at names above characters and hit a training dummy.'
+    - label: 'Font size slider: Tick Use one font size for the whole UI and drag Font size from 8 to 96.'
+    - label: 'Font size box: Type 120 in the Font size box, then type 4 and click away.'
+    - label: 'Edit boxes fit their text: Turn the typeface switch on, set Font size to 100 and open the LibAPH and APH-ccessibility panels. Look at the numbers in the slider boxes, then try sizes 40 and 1.'
+    - label: 'Size without a typeface: With the whole-UI tick off, leave the size tick on and /reloadui.'
+    - label: 'Size off: Untick Use one font size for the whole UI.'
+    - label: 'Align text: Open Text format, pick Right in Align text, open Inventory and the Character screen, then pick Center and Left.'
+    - label: 'Line spacing: Set Line spacing to about 10 and open a quest or an item description.'
+    - label: 'Line spacing below 0: Set Line spacing to about -4 and open a quest or an item description. Then set it to 0.'
+    - label: 'Indent: Set Indent to about 20 and open a quest or an item description.'
+    - label: 'Indent below 0: Set Indent to about -20 and open a quest or an item description. Then set it to 0.'
+    - label: 'Uppercase: Pick UPPERCASE in Change case and open Inventory.'
+    - label: 'Other cases: Pick lowercase, Sentence case, Capitalize Each Word, then tOGGLE cASE, opening a menu each time.'
+    - label: 'Underline and strikethrough: Tick Underline, then Strikethrough, and open Inventory.'
+    - label: 'Font color: Tick Use one font color and pick a color in Font color.'
+    - label: 'Format after reload: With a Text format setting on, /reloadui and open a menu.'
+    - label: 'Frame rate: With every Text format setting on, stand in a city and watch the frame rate for a minute.'
+    - label: 'Reset Text Format: Press the red Reset Text Format.'
+    - label: 'Reset to Defaults: Change the Typeface, Font size and a Text format setting, then press the red Reset to Defaults at the bottom of the panel.'
+    - label: 'Bug Report button: Open the add-on''s settings and look at the top, then press BUG REPORT.'
+    - label: 'Size 1 to 100: Drag Font size to 1 and to 100, then type 144.'
+    - label: 'Fit text to its boxes: Turn the typeface switch on with Oswald, then tick and untick Fit text to its boxes.'
+    - label: 'Dyslexia Reader preset: Turn the typeface switch on and pick Dyslexia Reader, then turn the switch off.'
+    - label: 'Move the first line too: Set Indent to -20, tick Move the first line too, then untick it.'
+    - label: 'Move text: Under Text format for the whole UI set Move left or right to 10 and Move up or down to -10, then set both back to 0.'
+    - label: 'Size of one kind: Turn Use one font size for the whole UI off. Under Size and format for each kind of text pick Headings and titles and set Size in percent to 150.'
+    - label: 'One size wins: With a kind at 150, turn Use one font size for the whole UI on, then off.'
+    - label: 'Format of one kind: Pick Books and letters, set Line spacing to 10 and open a book. Then set it back to 0.'
+    - label: 'Move one kind: Pick Key hints and set Move up or down to -5.'
+    - label: 'Gamepad menus: In gamepad mode, pick Gamepad menus and set Size in percent to 120.'
+    - label: 'Chat keeps its size: Set every kind to 200, then look at chat.'
+    - label: 'Kind list follows: Change Body text, then pick Books and letters, then Body text again.'
+    - label: 'Reset kinds: Press Reset This Kind on a changed kind. Then change two kinds and press Reset Every Kind.'
+    - label: 'Kinds after reload: Set a kind to 150, reload the UI, then type /aphfontsoff.'
+    - label: 'Key hints on gamepad: In gamepad mode pick Key hints, set Size in percent to 150 and open the inventory. Then set it back to 100.'
+    - label: 'Kind preview: Under Size and format for each kind of text pick each kind in turn and look at the preview. Then pick Body text and move Line spacing and Move left or right, letting go of the slider each time.'
+    - label: 'Kind preview with a controller: In gamepad mode open Add-On Settings, LibAPH-ccessibilityFonts, pick Body text, open Line spacing and move through the values, then press Back. Pick Headings and titles and open Line spacing again.'
+    - label: 'Text format and language preview with a controller: In gamepad mode open Indent under Text format and move through the values. Then select Preview, push the RIGHT ANALOG STICK down, and move to Move up or down under Text format.'
+    - label: 'Typeface preview with a controller: In gamepad mode, with Body text picked, open Typeface and move through the faces without confirming, then press Back.'
+- type: textarea
+  id: notes
+  attributes:
+    label: Anything broken, partly working, or not tested
+    description: 'One line per issue: which test, what happened instead of Expected.'
+    placeholder: 'e.g. PC-AF-06 Your own font: the name is listed but the text stays in the old font'
