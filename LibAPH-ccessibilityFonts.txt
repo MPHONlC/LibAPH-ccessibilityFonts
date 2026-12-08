@@ -1,8 +1,8 @@
 ## Title: LibAPH-ccessibilityFonts
 ## Description: Free fonts any add-on can use, and a whole-UI font switch: readable, serif, handwritten, pixel, blackletter and monospace faces, plus CJK fonts, one of them covering every language the game has and Korean. All converted to the .slug format the game loads.
 ## IsLibrary: true
-## AddOnVersion: 26120822
-## Version: 2026.12.08.22.31
+## AddOnVersion: 26120901
+## Version: 2026.12.09.01.04
 ## Author: |ca500f3A|r|cb400e6P|r|cc300daH|r|cd200cdO|r|ce100c1NlC|r
 ## APIVersion: 101051 101052
 ## SavedVariables: LibAPHccessibilityFonts_SV
