@@ -4,7 +4,7 @@
 
 *Free fonts any add-on can use, and a whole-UI font switch.*
 
-![Version](https://img.shields.io/badge/version-2026.12.08.22.04-9CD04C?style=flat-square)
+![Version](https://img.shields.io/badge/version-2026.12.08.22.31-9CD04C?style=flat-square)
 ![ESO API](https://img.shields.io/badge/ESO%20API-101051%20%7C%20101052-00FFFF?style=flat-square)
 ![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-fa9c1b?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-PC-FF69B4?style=flat-square)
