@@ -84,10 +84,10 @@ jobs:
         with:
           addon_name: 'LibAPH-ccessibilityFonts'
 
-      - name: Build addon zip (excludes anything in .build-ignore)
+      - name: Build addon zip (manifest files, BuildHash.lua, CHANGELOG.md, LICENSE.md)
         run: |
           mkdir -p /tmp/build/LibAPH-ccessibilityFonts
-          rsync -a --exclude-from=.build-ignore --exclude='.*' --exclude='__*' ./ /tmp/build/LibAPH-ccessibilityFonts/
+          python3 .github/scripts/build_zip.py ./ /tmp/build/LibAPH-ccessibilityFonts
           cd /tmp/build && zip -r LibAPH-ccessibilityFonts-${{ steps.version.outputs.display_version }}.zip LibAPH-ccessibilityFonts
           echo "zip_file=/tmp/build/LibAPH-ccessibilityFonts-${{ steps.version.outputs.display_version }}.zip" >> "$GITHUB_ENV"
 
