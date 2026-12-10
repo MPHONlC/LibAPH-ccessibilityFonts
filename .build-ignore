@@ -1,0 +1,16 @@
+.git
+.github
+.luacheckrc
+.eso-auditrc
+.build-ignore
+README_ESOUI.txt
+CHANGELOG_ESOUI.txt
+CHANGELOG_GITHUB.txt
+README_BBCODE.txt
+CHANGELOG_BBCODE.txt
+CHANGELOG_GFM.txt
+LibAPH-ccessibilityFonts-Test-Checklist.xlsx
+.*
+__*
+Example-Font/
+ExampleFont.slug
